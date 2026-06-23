@@ -1,0 +1,5 @@
+server.log
+server.err
+prototype-pages/
+.repo-git/
+.git-broken-onedrive-placeholder/
